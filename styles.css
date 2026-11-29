@@ -727,3 +727,26 @@ nav.bp-toc a.on{background:none!important;font-weight:500!important;color:var(--
   .bp-end{padding:26px 22px}
   .bp-end .btn{width:100%}
 }
+
+/* Contact: booking instead of a form */
+.ct-sec{padding:20px 0 90px}
+.ct-grid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:22px;align-items:start}
+.ct-book{position:relative;overflow:hidden;padding:52px;border-radius:32px;background:linear-gradient(135deg,#eef8f8 0%,#f7f3ee 60%,#f4ece3 100%);border:1px solid var(--line)}
+.ct-k{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sun)}
+.ct-book h2{margin:12px 0 16px}
+.ct-book p{color:var(--mut);font-size:18px;max-width:560px}
+.ct-book .btn{margin:26px 0 0;background:var(--ink);color:#fff;font-size:17px;padding:16px 28px}
+.ct-book .btn:hover{background:var(--sun)}
+.ct-small{font-size:14px!important;margin-top:12px}
+.ct-side{display:grid;gap:12px}
+.ct-ch{display:flex;align-items:center;gap:16px;padding:20px 22px;border-radius:22px;background:#fff;border:1px solid var(--line);text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s}
+.ct-ch:hover{transform:translateY(-3px);box-shadow:0 22px 40px -30px #0006}
+.ct-ic{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--aqua)}
+.ct-ch b{display:block;font-size:17px}
+.ct-ch span span{display:block;color:var(--mut);font-size:15.5px;word-break:break-word}
+.ct-next{padding:24px 26px;border-radius:22px;background:var(--ink);color:#fff}
+.ct-next h3{color:#fff;font-size:20px;margin:0 0 12px}
+.ct-next ol{margin:0;padding-left:20px;display:grid;gap:6px;color:#e8e2da}
+.ct-next ol li::marker{color:var(--aqua)}
+.ct-next p{color:#bdb6ad;font-size:14.5px;margin:16px 0 0}
+@media(max-width:900px){.ct-grid{grid-template-columns:1fr}.ct-book{padding:34px 26px;border-radius:26px}.ct-book .btn{width:100%;text-align:center}}

@@ -4,7 +4,7 @@
 
 - Headquarters: Vancouver, Canada (Pacific time). Primary markets: Canada, the United States and Europe. Also serves the Middle East (UAE, Saudi Arabia, Qatar and the wider region).
 - Contact: hello@tectostack.com. Replies within one business day.
-- How to start: a free 30-minute consultation with a senior engineer. If a client needs proof before committing, Tectostack can do a small piece of sample work, such as a clickable prototype, an API endpoint or an AI demo on the client's data.
+- How to start: book a free 30-minute consultation with a senior engineer at https://calendly.com/hos-solitonpower/tectostack-intro-consult. If a client needs proof before committing, Tectostack can do a small piece of sample work, such as a clickable prototype, an API endpoint or an AI demo on the client's data.
 - Pricing: fixed quotes in CAD (USD, EUR, GBP, CHF and others on request). Discovery sprint $2,500; MVP from $12,000; engineer on retainer $7,500/month or $115/hour.
 - Speed: discovery sprint 1 to 2 weeks; AI pilot 2 to 4 weeks; MVP 6 to 10 weeks; weekly demos on a live staging site.
 - Part of the Soliton Power group of companies: https://www.solitonpower.com
