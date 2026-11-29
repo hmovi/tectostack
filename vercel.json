@@ -3,12 +3,126 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/why-vancouver", "destination": "/vancouver", "permanent": true },
-    { "source": "/ai", "destination": "/ai-integration", "permanent": true },
-    { "source": "/mena", "destination": "/middle-east", "permanent": true }
+    {
+      "source": "/why-vancouver",
+      "destination": "/vancouver",
+      "permanent": true
+    },
+    {
+      "source": "/ai",
+      "destination": "/ai-integration",
+      "permanent": true
+    },
+    {
+      "source": "/mena",
+      "destination": "/middle-east",
+      "permanent": true
+    },
+    {
+      "source": "/about_1",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/about_1.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/us",
+      "destination": "/usa",
+      "permanent": true
+    },
+    {
+      "source": "/united-states",
+      "destination": "/usa",
+      "permanent": true
+    },
+    {
+      "source": "/eu",
+      "destination": "/europe",
+      "permanent": true
+    },
+    {
+      "source": "/uk",
+      "destination": "/europe",
+      "permanent": true
+    },
+    {
+      "source": "/blog/index",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/articles",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/news",
+      "destination": "/blog",
+      "permanent": true
+    }
   ],
   "headers": [
-    { "source": "/(.*)\\.(jpg|png|svg|ico)", "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=604800" }] },
-    { "source": "/(.*)", "headers": [{ "key": "X-Content-Type-Options", "value": "nosniff" }, { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }] }
+    {
+      "source": "/blog/feed.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/rss+xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/(styles.css|script.js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(SEO-EDITS.md|styles_1.css|app/(.*))",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(jpg|png|svg|ico)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }

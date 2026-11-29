@@ -1,28 +1,58 @@
 # Tectostack
 
-> Tectostack is a senior-led, 100% AI-forward software development company based in Vancouver, British Columbia, Canada. It has a dedicated sales team in the Middle East and North Africa (MENA) and development teams across North America, Europe and South Asia. It builds web apps, mobile apps, APIs, AI integrations, data systems, video platforms and cloud infrastructure, with a written scope and a fixed quote before work starts.
+> Tectostack is a senior-led, AI-forward software development company based in Vancouver, British Columbia, Canada. Its primary clients are companies in Canada, the United States and Europe that need custom software built, and it also serves companies across the Middle East. It has teams in Toronto, London, Zurich, Dubai, Abu Dhabi, Bangalore and Colombo. It builds web apps, mobile apps, APIs, AI integrations, data systems, video platforms and cloud infrastructure, with a written scope and a fixed quote before work starts.
 
-- Headquarters: Vancouver, Canada. Serves companies in Canada, the Middle East (including the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain, Oman, Egypt, Jordan and Morocco) and worldwide.
-- Contact: hello@tectostack.com. Replies within one business day. Free 30-minute consultation.
-- Pricing: fixed quotes in CAD (USD, EUR and others on request). Discovery sprint $2,500; MVP from $12,000; engineer on retainer $7,500/month or $115/hour.
+- Headquarters: Vancouver, Canada (Pacific time). Primary markets: Canada, the United States and Europe. Also serves the Middle East (UAE, Saudi Arabia, Qatar and the wider region).
+- Contact: hello@tectostack.com. Replies within one business day.
+- How to start: a free 30-minute consultation with a senior engineer. If a client needs proof before committing, Tectostack can do a small piece of sample work, such as a clickable prototype, an API endpoint or an AI demo on the client's data.
+- Pricing: fixed quotes in CAD (USD, EUR, GBP, CHF and others on request). Discovery sprint $2,500; MVP from $12,000; engineer on retainer $7,500/month or $115/hour.
 - Speed: discovery sprint 1 to 2 weeks; AI pilot 2 to 4 weeks; MVP 6 to 10 weeks; weekly demos on a live staging site.
 - Part of the Soliton Power group of companies: https://www.solitonpower.com
 
 ## Services
-- [Custom web applications](https://www.tectostack.com/custom-web-applications): Custom web applications, SaaS products and customer portals built by senior engineers in Vancouver, Canada, for companies in the Middle East and worldwide. Starting at $12,000 CAD, typically 6 to 10 weeks.
-- [iOS and Android apps](https://www.tectostack.com/mobile-app-development): iOS and Android apps from one codebase, built by a senior team in Vancouver, Canada. Push notifications, offline mode and app store launch, for MENA and beyond. Starting at $25,000 CAD, typically 10 to 16 weeks.
-- [APIs and backend engineering](https://www.tectostack.com/api-backend-development): Fast, documented APIs and backends in FastAPI and Django: sign-in, payments, queues and integrations. Senior engineers in Vancouver, Canada, serving MENA. Starting at $15,000 CAD, typically 6 to 10 weeks.
-- [AI development and integration](https://www.tectostack.com/ai-development): AI assistants, document Q&A, transcription and private on-site models from a 100% AI-forward team in Vancouver, Canada. Pilots in 2 to 4 weeks, for MENA too. Starting at $9,000 CAD, typically 2 to 4 week pilot.
-- [Data engineering and real-time systems](https://www.tectostack.com/data-engineering): Data pipelines, event streaming, time-series storage and live dashboards, built by senior engineers in Vancouver, Canada, for companies in MENA and worldwide. Starting at $12,000 CAD, typically 6 to 8 weeks.
-- [Video and media platforms](https://www.tectostack.com/video-streaming-platforms): Video and media platforms with HLS and DASH streaming, resumable uploads and FFmpeg transcoding, built by a senior team in Vancouver, Canada, serving MENA. Starting at $30,000 CAD, typically 12 to 14 weeks.
-- [Cloud, DevOps and observability](https://www.tectostack.com/cloud-devops): Docker and Cloud Run deployments, CI/CD and Grafana observability from senior engineers in Vancouver, Canada. Reliable releases for MENA and global teams. Starting at $8,000 CAD, typically about 4 weeks.
+- [Custom web applications](https://www.tectostack.com/custom-web-applications): Custom web applications, SaaS products and customer portals built by senior engineers in Vancouver, Canada, for companies in Canada, the US and Europe. Starting at $12,000 CAD, typically 6 to 10 weeks.
+- [iOS and Android apps](https://www.tectostack.com/mobile-app-development): iOS and Android apps from one codebase, built by a senior team in Vancouver, Canada. Push notifications, offline mode and app store launch,. Starting at $25,000 CAD, typically 10 to 16 weeks.
+- [APIs and backend engineering](https://www.tectostack.com/api-backend-development): Fast, documented APIs and backends in FastAPI and Django: sign-in, payments, queues and integrations. Senior engineers in Vancouver, Canada. Starting at $15,000 CAD, typically 6 to 10 weeks.
+- [AI development and integration](https://www.tectostack.com/ai-development): AI assistants, document Q&A, transcription and private on-site models from a 100% AI-forward team in Vancouver, Canada. Pilots in 2 to 4 weeks. Starting at $9,000 CAD, typically 2 to 4 week pilot.
+- [Data engineering and real-time systems](https://www.tectostack.com/data-engineering): Data pipelines, event streaming, time-series storage and live dashboards, built by senior engineers in Vancouver, Canada, for companies in Canada, the US and Europe. Starting at $12,000 CAD, typically 6 to 8 weeks.
+- [Video and media platforms](https://www.tectostack.com/video-streaming-platforms): Video and media platforms with HLS and DASH streaming, resumable uploads and FFmpeg transcoding, built by a senior team in Vancouver, Canada. Starting at $30,000 CAD, typically 12 to 14 weeks.
+- [Cloud, DevOps and observability](https://www.tectostack.com/cloud-devops): Docker and Cloud Run deployments, CI/CD and Grafana observability from senior engineers in Vancouver, Canada. Reliable releases for teams in North America and Europe. Starting at $8,000 CAD, typically about 4 weeks.
 - [QA and test automation](https://www.tectostack.com/qa-test-automation): Automated testing with pytest, Playwright and Vitest, plus static analysis and coverage in your pipeline. Senior QA engineering from Vancouver, Canada. Starting at $5,000 CAD, typically 2 to 3 weeks.
 
+## Who we serve
+- [Canada](https://www.tectostack.com/canada): local team in Vancouver and Toronto, quotes in CAD, Canadian contracts, Canadian data hosting
+- [United States](https://www.tectostack.com/usa): nearshore from Pacific time, CUSMA, quotes in USD
+- [Europe](https://www.tectostack.com/europe): teams in London and Zurich, GDPR-aware builds, EU adequacy decision for Canada (PIPEDA), EUR/GBP/CHF quotes
+- [Middle East](https://www.tectostack.com/middle-east): teams in Dubai and Abu Dhabi, Arabic and right-to-left interfaces
+
 ## Key pages
-- [Home](https://www.tectostack.com/): overview, examples and the MENA sales model
-- [Tectostack for the Middle East](https://www.tectostack.com/middle-east): how Middle East and North Africa companies work with a Canadian team
+- [Home](https://www.tectostack.com/): overview, examples, regions served and the free consultation and sample work offer
+- [Services](https://www.tectostack.com/services)
 - [AI Integration](https://www.tectostack.com/ai-integration): how Tectostack uses AI and adds it to client products
 - [Prices](https://www.tectostack.com/prices): packages and an estimator
 - [Why Vancouver](https://www.tectostack.com/vancouver): time zones, trade agreements, talent and Canadian IP law
 - [About](https://www.tectostack.com/about): team and way of working
+- [Blog](https://www.tectostack.com/blog): articles on AI-assisted engineering, planning, security and compliance (RSS: https://www.tectostack.com/blog/feed.xml)
 - [Contact](https://www.tectostack.com/contact)
+
+## Blog articles
+- [Building software for the Middle East: Arabic, RTL, payments and data residency](https://www.tectostack.com/blog/building-software-middle-east-rtl) (2026-11-24): What changes when your product serves customers in the Gulf and wider Middle East: right-to-left layouts, Arabic content, local payments, data residency and time zones.
+- [Observability with OpenTelemetry: know what your software is doing](https://www.tectostack.com/blog/opentelemetry-observability-guide) (2026-11-10): Logs, metrics and traces explained for product owners, and how we use OpenTelemetry, Grafana and alerts to find problems before customers do.
+- [Native, React Native, Flutter or Capacitor? Choosing a mobile stack in 2026](https://www.tectostack.com/blog/mobile-app-stack-2026) (2026-10-29): A practical comparison of native Swift and Kotlin, React Native, Flutter and Capacitor for business apps, with the questions that should decide your choice.
+- [Software supply chain security: SBOMs, dependency scanning and signed builds](https://www.tectostack.com/blog/software-supply-chain-security-sbom) (2026-10-20): Most code in your product was written by someone else. How to know what is in it, keep it patched and prove your builds have not been tampered with.
+- [Modernizing legacy software without a big-bang rewrite](https://www.tectostack.com/blog/legacy-software-modernization-strangler) (2026-10-08): Big rewrites fail more often than they succeed. How to modernize an old system piece by piece with the strangler pattern, tests and AI-assisted refactoring.
+- [12 ways to cut your cloud bill without slowing down](https://www.tectostack.com/blog/cloud-cost-control-finops) (2026-09-29): Practical FinOps for startups and growing companies: right-sizing, autoscaling, storage tiers, AI inference costs and the alerts that stop surprises.
+- [How to scope an MVP in two weeks](https://www.tectostack.com/blog/scope-mvp-discovery-sprint) (2026-09-17): Our discovery sprint, step by step: from a vague idea to a clickable prototype, a written scope and a fixed quote in one to two weeks.
+- [AI writes the code. Who checks it?](https://www.tectostack.com/blog/ai-generated-code-senior-review) (2026-09-08): AI coding agents produce more code than ever, and developers trust it less. How we review AI-written code so speed does not turn into technical debt.
+- [Cyber Resilience Act: vulnerability reporting starts 11 September](https://www.tectostack.com/blog/cyber-resilience-act-reporting-september-2026) (2026-08-27): From 11 September 2026, manufacturers of software and connected products sold in the EU must report actively exploited vulnerabilities and severe incidents. What to prepare.
+- [Passkeys: how to retire passwords in your app](https://www.tectostack.com/blog/passkeys-modern-authentication) (2026-08-18): Passkeys replace passwords with phishing-resistant, device-based sign-in. How they work, how to add them to an existing app, and how to handle account recovery.
+- [GDPR and working with a Canadian software team: what European companies should know](https://www.tectostack.com/blog/gdpr-canada-adequacy-software-partner) (2026-08-06): Canada holds an EU adequacy decision for commercial organizations under PIPEDA. What that means for European companies sharing personal data with a Canadian development team.
+- [EU AI Act: the transparency rules that apply from 2 August](https://www.tectostack.com/blog/eu-ai-act-transparency-august-2026) (2026-07-28): From 2 August 2026, the EU AI Act’s transparency obligations apply. What chatbots, AI-generated content and other AI features need, and a checklist for product teams.
+- [Why PostgreSQL is our default database (and when it isn’t)](https://www.tectostack.com/blog/postgresql-default-database) (2026-07-16): PostgreSQL handles relational data, JSON, full-text search, vectors and time series. Why we start most projects on Postgres, and the cases where we choose something else.
+- [Build or buy? When custom software beats another SaaS subscription](https://www.tectostack.com/blog/build-vs-buy-custom-software-saas) (2026-07-07): A practical framework for deciding between off-the-shelf SaaS, low-code and custom software, and how to combine them without creating a mess.
+- [Building a document assistant your team will actually trust](https://www.tectostack.com/blog/rag-document-assistant-production) (2026-06-25): Retrieval-augmented generation (RAG) lets staff ask questions of your own documents. How to build one that cites sources, respects permissions and stays accurate.
+- [MCP explained: how to connect your business systems to AI agents](https://www.tectostack.com/blog/model-context-protocol-explained) (2026-06-16): The Model Context Protocol (MCP) is becoming the standard way to give AI agents safe access to your data and tools. What it is, when you need it and how to do it securely.
+- [The European Accessibility Act, one year on: what your website and app need](https://www.tectostack.com/blog/european-accessibility-act-websites-apps) (2026-06-04): The European Accessibility Act has applied since 28 June 2025, including to non-EU companies selling to EU consumers. What it covers and how to build accessible software.
+- [How much does custom software cost in 2026?](https://www.tectostack.com/blog/custom-software-cost-2026) (2026-05-26): Realistic price ranges for web apps, mobile apps, AI features and integrations in 2026, what drives the cost, and how to keep your budget under control.
+- [Why US companies are hiring software teams in Canada](https://www.tectostack.com/blog/nearshore-software-development-canada-us) (2026-05-14): Same time zones, a familiar legal system and rates below most US agencies. What US companies should know before hiring a nearshore software team in Canada.
+- [Vibe coding vs agentic engineering: what it means for your next software project](https://www.tectostack.com/blog/agentic-engineering-vs-vibe-coding) (2026-05-05): Vibe coding gets you a demo. Agentic engineering gets you software you can run. What the difference means for budgets, timelines and risk when you hire a team.
