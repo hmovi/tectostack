@@ -94,7 +94,16 @@
       ]
     },
     {
-      "source": "/(SEO-EDITS.md|styles_1.css|app/(.*))",
+      "source": "/(SEO-EDITS\\.md|styles_1\\.css)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/app/:path*",
       "headers": [
         {
           "key": "X-Robots-Tag",
