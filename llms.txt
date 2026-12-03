@@ -36,6 +36,7 @@
 - [Contact](https://www.tectostack.com/contact)
 
 ## Blog articles
+- [Post-quantum cryptography: what the NSA warning means for your software](https://www.tectostack.com/blog/post-quantum-cryptography-nsa-warning) (2026-12-03): The NSA and major tech firms urge a faster move to post-quantum encryption. What changed, the deadlines, and five practical steps for software owners.
 - [Building software for the Middle East: Arabic, RTL, payments and data residency](https://www.tectostack.com/blog/building-software-middle-east-rtl) (2026-11-24): What changes when your product serves customers in the Gulf and wider Middle East: right-to-left layouts, Arabic content, local payments, data residency and time zones.
 - [Observability with OpenTelemetry: know what your software is doing](https://www.tectostack.com/blog/opentelemetry-observability-guide) (2026-11-10): Logs, metrics and traces explained for product owners, and how we use OpenTelemetry, Grafana and alerts to find problems before customers do.
 - [Native, React Native, Flutter or Capacitor? Choosing a mobile stack in 2026](https://www.tectostack.com/blog/mobile-app-stack-2026) (2026-10-29): A practical comparison of native Swift and Kotlin, React Native, Flutter and Capacitor for business apps, with the questions that should decide your choice.
