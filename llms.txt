@@ -31,7 +31,7 @@
 - [AI Integration](https://www.tectostack.com/ai-integration): how Tectostack uses AI and adds it to client products
 - [Prices](https://www.tectostack.com/prices): packages and an estimator
 - [Why Vancouver](https://www.tectostack.com/vancouver): time zones, trade agreements, talent and Canadian IP law
-- [About](https://www.tectostack.com/about): team and way of working
+- [About](https://www.tectostack.com/about): who we are and how we work
 - [Blog](https://www.tectostack.com/blog): articles on AI-assisted engineering, planning, security and compliance (RSS: https://www.tectostack.com/blog/feed.xml)
 - [Contact](https://www.tectostack.com/contact)
 
