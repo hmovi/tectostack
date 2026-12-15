@@ -34,6 +34,8 @@
 - [About](https://www.tectostack.com/about): who we are and how we work
 - [Blog](https://www.tectostack.com/blog): articles on AI-assisted engineering, planning, security and compliance (RSS: https://www.tectostack.com/blog/feed.xml)
 - [Contact](https://www.tectostack.com/contact)
+- [Privacy policy](https://www.tectostack.com/privacy)
+- [Cookie policy](https://www.tectostack.com/cookies)
 
 ## Blog articles
 - [Canada-India trade deal: what it means for software and IT services](https://www.tectostack.com/blog/canada-india-trade-deal-software-it-services) (2026-12-13): Canada and India have finished negotiating a trade deal covering IT services and digital trade. What it means for software buyers and builders, and what to do now.
