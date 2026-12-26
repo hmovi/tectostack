@@ -11,7 +11,7 @@
 
 ## Services
 - [Custom web applications](https://www.tectostack.com/custom-web-applications): Custom web applications, SaaS products and customer portals built by senior engineers in Vancouver, Canada, for companies in Canada, the US and Europe. Starting at $12,000 CAD, typically 6 to 10 weeks.
-- [iOS and Android apps](https://www.tectostack.com/mobile-app-development): iOS and Android apps from one codebase, built by a senior team in Vancouver, Canada. Push notifications, offline mode and app store launch,. Starting at $25,000 CAD, typically 10 to 16 weeks.
+- [iOS and Android apps](https://www.tectostack.com/mobile-app-development): iOS and Android apps from one codebase, built by a senior team in Vancouver, Canada. Push notifications, offline mode and app store launch included. Starting at $25,000 CAD, typically 10 to 16 weeks.
 - [APIs and backend engineering](https://www.tectostack.com/api-backend-development): Fast, documented APIs and backends in FastAPI and Django: sign-in, payments, queues and integrations. Senior engineers in Vancouver, Canada. Starting at $15,000 CAD, typically 6 to 10 weeks.
 - [AI development and integration](https://www.tectostack.com/ai-development): AI assistants, document Q&A, transcription and private on-site models from a 100% AI-forward team in Vancouver, Canada. Pilots in 2 to 4 weeks. Starting at $9,000 CAD, typically 2 to 4 week pilot.
 - [Data engineering and real-time systems](https://www.tectostack.com/data-engineering): Data pipelines, event streaming, time-series storage and live dashboards, built by senior engineers in Vancouver, Canada, for companies in Canada, the US and Europe. Starting at $12,000 CAD, typically 6 to 8 weeks.
