@@ -38,6 +38,8 @@
 - [Cookie policy](https://www.tectostack.com/cookies)
 
 ## Blog articles
+- [Your developer is leaving. How to take back control of your software](https://www.tectostack.com/blog/take-over-software-project-developer-left) (2026-12-29): Access disappears faster than knowledge. What to collect this week, who owns the code, and how to choose between a fix and a rebuild.
+- [The order was paid, but never arrived. Why integrations fail quietly](https://www.tectostack.com/blog/webhook-integration-failures-lost-orders) (2026-12-29): When two systems stop talking, nobody gets an error. How orders and payments go missing, and five fixes that catch them.
 - [A New Year security reset: five lessons from the biggest breaches of 2026](https://www.tectostack.com/blog/new-year-security-reset-lessons-from-2026-breaches) (2026-12-26): One phone call exposed 42 million records. One stolen login reached nearly 200 companies. What to fix in the first two weeks of January.
 - [The memory shortage isn't over. How to plan servers, laptops and cloud for 2027](https://www.tectostack.com/blog/memory-shortage-2027-server-cloud-costs) (2026-12-26): Spot prices are finally slipping, but supply looks tight all year. When to buy, when to wait, and how to need less memory.
 - [New Year, new rule for apps: California's age signal starts on 1 January](https://www.tectostack.com/blog/app-age-verification-laws-january-2027) (2026-12-26): From 1 January, California expects apps to ask the phone for a user's age range. Who's affected, the dates that follow, and what to build.
