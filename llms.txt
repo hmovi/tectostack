@@ -38,6 +38,8 @@
 - [Cookie policy](https://www.tectostack.com/cookies)
 
 ## Blog articles
+- [What Gartner and Forrester predict for software in 2027, and what it means for you](https://www.tectostack.com/blog/2027-software-ai-predictions-gartner-forrester) (2026-12-31): AI takes a fifth of tech budgets, agents get their own identities, and a major failure from unreviewed AI code is expected. The forecasts that matter.
+- [2026 in review: the year AI agents started writing most of the code](https://www.tectostack.com/blog/2026-year-in-review-software-ai) (2026-12-31): Agents wrote most of the code at some companies. Reviews slowed, security reports doubled and AI bills tripled. What 2026 taught software teams.
 - [Your developer is leaving. How to take back control of your software](https://www.tectostack.com/blog/take-over-software-project-developer-left) (2026-12-29): Access disappears faster than knowledge. What to collect this week, who owns the code, and how to choose between a fix and a rebuild.
 - [The order was paid, but never arrived. Why integrations fail quietly](https://www.tectostack.com/blog/webhook-integration-failures-lost-orders) (2026-12-29): When two systems stop talking, nobody gets an error. How orders and payments go missing, and five fixes that catch them.
 - [A New Year security reset: five lessons from the biggest breaches of 2026](https://www.tectostack.com/blog/new-year-security-reset-lessons-from-2026-breaches) (2026-12-26): One phone call exposed 42 million records. One stolen login reached nearly 200 companies. What to fix in the first two weeks of January.
